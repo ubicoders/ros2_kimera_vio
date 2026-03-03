@@ -8,18 +8,18 @@ namespace UbiSVO {
 
 struct CameraConfig {
   // KITTI
-  double fx = 718.8560;
-  double fy = 718.8560;
-  double cx = 607.1928;
-  double cy = 185.2157;
-  double baseline = 0.537;
+  // double fx = 718.8560;
+  // double fy = 718.8560;
+  // double cx = 607.1928;
+  // double cy = 185.2157;
+  // double baseline = 0.537;
 
   // EuroC (RECTIFIED)
-  // double fx = 436.23459;
-  // double fy = 436.23459;
-  // double cx = 364.44123;
-  // double cy = 256.95168;
-  // double baseline = 0.11008;
+  double fx = 436.23459;
+  double fy = 436.23459;
+  double cx = 364.44123;
+  double cy = 256.95168;
+  double baseline = 0.11008;
 
   // Custom VO
   // double fx = 1797.045;
